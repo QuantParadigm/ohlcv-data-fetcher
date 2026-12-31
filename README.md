@@ -34,7 +34,7 @@ The design favors simple, inspectable CSV files and incremental updates over a d
 - **Gap handling:** optionally create rows for missing candle intervals; missing prices are forward-filled and missing volume is set to zero.
 - **CSV storage:** maintain one CSV file per symbol and replace files atomically after a successful write.
 - **Run summaries:** report how many symbols were downloaded, updated, unchanged, skipped, or failed.
-- **Only 0.1 error rate :** the tests showed that processor rarely fails
+- **Less 0.1 error rate :** the tests showed that processor rarely fails
 - **Very fast :** downloading 8 million candles might take between 10 to 20 minutes 
 - **Flexible design :** thanks to ccxt , you can easily use it for other exchanges as well , it takes minor changes
 
