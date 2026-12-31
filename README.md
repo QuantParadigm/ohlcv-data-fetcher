@@ -6,7 +6,7 @@ The project is intended as a reusable market-data collection utility for researc
 
 > **Project status:** A useful working foundation, but treat it as a project in development until you have tested it against your own markets, timeframes, network conditions, and data-quality requirements. Read the limitations below before using its output for research or backtesting.
 
-## Why I built it
+## Why We built it
 
 Downloading candles once is straightforward. Maintaining a local dataset over time is more involved: requests have limits, historical ranges may need several API calls, results can overlap, and a process should not need to download its entire history every time it runs.
 
